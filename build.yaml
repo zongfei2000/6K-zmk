@@ -1,3 +1,4 @@
-﻿include:
+include:
   - board: nice_nano//zmk
-    shield: sixkey_enc
+    cmake-args:
+      - -DDTC_OVERLAY_FILE=config/sixkey_enc.overlay
