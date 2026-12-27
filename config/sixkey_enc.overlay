@@ -19,6 +19,21 @@
             <&gpio1 4  (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;  /* ENC_SW D8 P1.04 */
     };
 
+    /* 必须增加 matrix‑transform，解决编译报错 Need a matrix transform */
+    matrix_transform: matrix-transform {
+        compatible = "zmk,matrix-transform";
+        kscan = <&kscan_direct>;
+        map = <
+            0
+            1
+            2
+            3
+            4
+            5
+            6
+        >;
+    };
+
     encoder0: encoder {
         compatible = "alps,ec11";
         a-gpios = <&gpio1 0 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>; /* D6 P1.00 */
