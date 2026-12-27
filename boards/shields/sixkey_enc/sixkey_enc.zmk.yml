@@ -1,0 +1,8 @@
+﻿file_format: "1"
+id: sixkey_enc
+name: SixKey + Encoder
+type: shield
+requires: [nice_nano]
+features:
+  - keys
+  - encoder
