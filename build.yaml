@@ -2,3 +2,4 @@ include:
   - board: nice_nano//zmk
     cmake-args:
       - -DDTC_OVERLAY_FILE=config/sixkey_enc.overlay
+      - -DCONF_FILE=config/sixkey_enc.conf
